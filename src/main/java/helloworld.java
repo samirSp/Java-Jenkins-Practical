@@ -7,7 +7,7 @@ public class helloworld {
         System.out.println("My First Jenkins Practical");
         System.out.println("Java Project Build Successful!");
 
-        System.out.println("My First Automatic Jenkins Build!");
+        System.out.println("My1 First Automatic Jenkins Build!");
 
     }
 }
